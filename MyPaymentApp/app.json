@@ -30,7 +30,10 @@
       },
       "package": "com.anonymous.mypaymentapp",
       "permissions": [
-        "android.permission.CAMERA"
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "web": {
@@ -51,6 +54,18 @@
         }
       ]
     ],
-    "main": "expo-router/entry"
+    "main": "expo-router/entry",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4b8df0a4-ef4b-453d-a04a-68c69e971d49"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/4b8df0a4-ef4b-453d-a04a-68c69e971d49"
+    }
   }
 }
