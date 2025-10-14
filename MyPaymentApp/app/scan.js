@@ -39,8 +39,8 @@ export default function ScanScreen() {
             return;
         }
 
-        let result = await ImagePicker.launchImageLibraryAsync({ 
-            mediaTypes: ImagePicker.MediaTypeOptions.Images, 
+        let result = await ImagePicker.launchImageLibraryAsync({
+            mediaTypes: ImagePicker.MediaTypeOptions.Images,
             quality: 1,
         });
 
@@ -56,16 +56,16 @@ export default function ScanScreen() {
             const randomMerchant = merchants[Math.floor(Math.random() * merchants.length)];
 
             Alert.alert(
-                'Scan Simulated', 
-                `QR code from gallery detected. Proceed to pay ${randomMerchant.name}?`, 
+                'Scan Simulated',
+                `QR code from gallery detected. Proceed to pay ${randomMerchant.name}?`,
                 [
                     { text: "Cancel", style: "cancel" },
-                    { 
-                        text: 'OK', 
-                        onPress: () => router.replace({ 
-                            pathname: '/(transaction)/send', 
-                            params: { contactId: randomMerchant.id, isMerchant: 'true' } 
-                        }) 
+                    {
+                        text: 'OK',
+                        onPress: () => router.replace({
+                            pathname: '/(transaction)/send',
+                            params: { contactId: randomMerchant.id, isMerchant: 'true' }
+                        })
                     }
                 ]
             );
@@ -73,12 +73,12 @@ export default function ScanScreen() {
     };
 
     const onBarcodeScanned = (scanningResult) => {
-        if (scanned) return; 
+        if (scanned) return;
         setScanned(true);
 
         const fullData = scanningResult.data;
         const scannedId = fullData.replace(/^(ANXIN-WALLET-|ANXIN-QR-|ANXIN-BAR-)/, '');
-        
+
         // Gabungkan data user dari store dan dari directory
         const allPossibleTargets = { ...users, ...userDirectory.reduce((acc, u) => ({ ...acc, [u.id]: u }), {}) };
         const target = allPossibleTargets[scannedId];
@@ -86,8 +86,8 @@ export default function ScanScreen() {
         if (target && scannedId !== user.id) {
             const isMerchant = target.type === 'merchant';
             Alert.alert(
-                isMerchant ? 'Merchant Found!' : 'User Found!', 
-                `Proceed to pay ${target.name}?`, 
+                isMerchant ? 'Merchant Found!' : 'User Found!',
+                `Proceed to pay ${target.name}?`,
                 [
                     { text: 'Cancel', onPress: () => setScanned(false) },
                     { text: 'OK', onPress: () => router.replace({ pathname: '/(transaction)/send', params: { contactId: scannedId, isMerchant: isMerchant ? 'true' : 'false' } }) }
@@ -101,7 +101,7 @@ export default function ScanScreen() {
     };
 
     const renderScanner = () => {
-        if (!permission) return <View style={styles.content}><ActivityIndicator color={Colors.primary}/></View>;
+        if (!permission) return <View style={styles.content}><ActivityIndicator color={Colors.primary} /></View>;
         if (!permission.granted) {
             return (
                 <View style={styles.permissionContainer}>
@@ -123,7 +123,7 @@ export default function ScanScreen() {
             </CameraView>
         );
     };
-    
+
     const qrCodeValue = `ANXIN-QR-${user.id}`;
     const barcodeValue = `ANXIN-BAR-${user.id}`;
 

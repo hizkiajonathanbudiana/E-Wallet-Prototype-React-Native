@@ -64,14 +64,14 @@ export default function AddCardScreen() {
         }
 
         Keyboard.dismiss();
-        router.push({ 
-            pathname: '/verify-otp', 
-            params: { 
+        router.push({
+            pathname: '/verify-otp',
+            params: {
                 action: 'add-card',
-                cardNumber: cardNumber.replace(/\s/g, ''), 
-                cardName, 
-                expiry 
-            } 
+                cardNumber: cardNumber.replace(/\s/g, ''),
+                cardName,
+                expiry
+            }
         });
     };
 
@@ -100,50 +100,50 @@ export default function AddCardScreen() {
                 <Text style={styles.title}>Add New Card</Text>
                 <View style={styles.inputGroup}>
                     <Text style={styles.label}>Card Number</Text>
-                    <TextInput 
-                        style={[styles.input, errors.cardNumber && styles.inputError]} 
-                        value={formatCardNumber(cardNumber)} 
-                        onChangeText={(text) => { setCardNumber(text); clearError('cardNumber'); }} 
-                        keyboardType="numeric" 
-                        placeholder="0000 0000 0000 0000" 
-                        placeholderTextColor={Colors.text_secondary} 
+                    <TextInput
+                        style={[styles.input, errors.cardNumber && styles.inputError]}
+                        value={formatCardNumber(cardNumber)}
+                        onChangeText={(text) => { setCardNumber(text); clearError('cardNumber'); }}
+                        keyboardType="numeric"
+                        placeholder="0000 0000 0000 0000"
+                        placeholderTextColor={Colors.text_secondary}
                         maxLength={19}
                     />
                 </View>
                 <View style={styles.inputGroup}>
                     <Text style={styles.label}>Name on Card</Text>
-                    <TextInput 
-                        style={[styles.input, errors.cardName && styles.inputError]} 
-                        value={cardName} 
-                        onChangeText={(text) => { setCardName(text); clearError('cardName'); }} 
-                        placeholder="e.g. Mrs. Chen" 
-                        placeholderTextColor={Colors.text_secondary} 
+                    <TextInput
+                        style={[styles.input, errors.cardName && styles.inputError]}
+                        value={cardName}
+                        onChangeText={(text) => { setCardName(text); clearError('cardName'); }}
+                        placeholder="e.g. Mrs. Chen"
+                        placeholderTextColor={Colors.text_secondary}
                     />
                 </View>
                 <View style={styles.row}>
                     <View style={[styles.inputGroup, { flex: 1, marginRight: 10 }]}>
                         <Text style={styles.label}>Expiry Date</Text>
-                        <TextInput 
-                            style={[styles.input, errors.expiry && styles.inputError]} 
-                            value={formatExpiry(expiry)} 
-                            onChangeText={(text) => { setExpiry(text); clearError('expiry'); }} 
-                            keyboardType="numeric" 
-                            placeholder="MM/YY" 
-                            placeholderTextColor={Colors.text_secondary} 
+                        <TextInput
+                            style={[styles.input, errors.expiry && styles.inputError]}
+                            value={formatExpiry(expiry)}
+                            onChangeText={(text) => { setExpiry(text); clearError('expiry'); }}
+                            keyboardType="numeric"
+                            placeholder="MM/YY"
+                            placeholderTextColor={Colors.text_secondary}
                             maxLength={5}
                         />
                     </View>
                     <View style={[styles.inputGroup, { flex: 1, marginLeft: 10 }]}>
                         <Text style={styles.label}>CVC</Text>
-                        <TextInput 
-                            style={[styles.input, errors.cvc && styles.inputError]} 
-                            value={cvc} 
-                            onChangeText={(text) => { setCvc(text); clearError('cvc'); }} 
-                            keyboardType="numeric" 
-                            placeholder="123" 
-                            placeholderTextColor={Colors.text_secondary} 
-                            maxLength={3} 
-                            secureTextEntry 
+                        <TextInput
+                            style={[styles.input, errors.cvc && styles.inputError]}
+                            value={cvc}
+                            onChangeText={(text) => { setCvc(text); clearError('cvc'); }}
+                            keyboardType="numeric"
+                            placeholder="123"
+                            placeholderTextColor={Colors.text_secondary}
+                            maxLength={3}
+                            secureTextEntry
                         />
                     </View>
                 </View>
@@ -158,81 +158,81 @@ export default function AddCardScreen() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  header: { 
-      paddingHorizontal: 10, 
-      paddingVertical: 12,
-      alignSelf: 'flex-start'
-  },
-  backButton: { 
-      flexDirection: 'row', 
-      alignItems: 'center' 
-  },
-  backButtonText: { 
-      color: Colors.primary, 
-      fontSize: 22, 
-      fontFamily: 'Inter_500Medium', 
-      marginLeft: -5 
-  },
-  title: { 
-      fontFamily: 'Inter_700Bold', 
-      fontSize: 32, 
-      color: Colors.primary, 
-      textAlign: 'center',
-      marginBottom: 32,
-  },
-  content: { 
-      flex: 1, 
-      paddingHorizontal: 20, 
-  },
-  inputGroup: { 
-      marginBottom: 24, 
-  },
-  label: { 
-      fontFamily: 'Inter_600SemiBold', 
-      fontSize: 20, 
-      color: Colors.text_secondary, 
-      marginBottom: 12, 
-  },
-  input: { 
-      backgroundColor: 'white', 
-      borderWidth: 2, 
-      borderColor: '#D1D5DB', 
-      borderRadius: 16, 
-      padding: 18, 
-      fontFamily: 'Inter_500Medium', 
-      fontSize: 22, 
-      color: Colors.text_primary, 
-  },
-  inputError: {
-      borderColor: Colors.red,
-  },
-  row: { 
-      flexDirection: 'row', 
-      justifyContent: 'space-between' 
-  },
-  footer: { 
-      padding: 20, 
-      paddingBottom: 40,
-      borderTopWidth: 1, 
-      borderTopColor: '#E5E7EB', 
-  },
-  saveButton: { 
-      backgroundColor: Colors.primary, 
-      padding: 18, 
-      borderRadius: 16, 
-      alignItems: 'center', 
-  },
-  saveButtonText: { 
-      fontFamily: 'Inter_600SemiBold', 
-      fontSize: 22, 
-      color: Colors.text_on_dark, 
-  },
-  shadow: {
-      shadowColor: "#000",
-      shadowOffset: { width: 0, height: 2 },
-      shadowOpacity: 0.23,
-      shadowRadius: 2.62,
-      elevation: 4,
-  },
+    container: { flex: 1, backgroundColor: Colors.background },
+    header: {
+        paddingHorizontal: 10,
+        paddingVertical: 12,
+        alignSelf: 'flex-start'
+    },
+    backButton: {
+        flexDirection: 'row',
+        alignItems: 'center'
+    },
+    backButtonText: {
+        color: Colors.primary,
+        fontSize: 22,
+        fontFamily: 'Inter_500Medium',
+        marginLeft: -5
+    },
+    title: {
+        fontFamily: 'Inter_700Bold',
+        fontSize: 32,
+        color: Colors.primary,
+        textAlign: 'center',
+        marginBottom: 32,
+    },
+    content: {
+        flex: 1,
+        paddingHorizontal: 20,
+    },
+    inputGroup: {
+        marginBottom: 24,
+    },
+    label: {
+        fontFamily: 'Inter_600SemiBold',
+        fontSize: 20,
+        color: Colors.text_secondary,
+        marginBottom: 12,
+    },
+    input: {
+        backgroundColor: 'white',
+        borderWidth: 2,
+        borderColor: '#D1D5DB',
+        borderRadius: 16,
+        padding: 18,
+        fontFamily: 'Inter_500Medium',
+        fontSize: 22,
+        color: Colors.text_primary,
+    },
+    inputError: {
+        borderColor: Colors.red,
+    },
+    row: {
+        flexDirection: 'row',
+        justifyContent: 'space-between'
+    },
+    footer: {
+        padding: 20,
+        paddingBottom: 40,
+        borderTopWidth: 1,
+        borderTopColor: '#E5E7EB',
+    },
+    saveButton: {
+        backgroundColor: Colors.primary,
+        padding: 18,
+        borderRadius: 16,
+        alignItems: 'center',
+    },
+    saveButtonText: {
+        fontFamily: 'Inter_600SemiBold',
+        fontSize: 22,
+        color: Colors.text_on_dark,
+    },
+    shadow: {
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.23,
+        shadowRadius: 2.62,
+        elevation: 4,
+    },
 });

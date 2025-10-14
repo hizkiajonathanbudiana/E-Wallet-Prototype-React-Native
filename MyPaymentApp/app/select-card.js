@@ -24,11 +24,11 @@ export default function SelectCardScreen() {
         playClickSound();
         const topUpNote = `Top up from ${card.bank} ${card.number}`;
         // NAVIGASI DIPERBAIKI DI SINI: Arahkan ke verify-otp dengan action 'top-up'
-        router.push({ 
-            pathname: '/verify-otp', 
-            params: { 
+        router.push({
+            pathname: '/verify-otp',
+            params: {
                 action: 'top-up',
-                amount: params.amount, 
+                amount: params.amount,
                 note: topUpNote,
                 cardNumber: card.number // Kirim nomor kartu untuk referensi
             }
@@ -89,24 +89,24 @@ export default function SelectCardScreen() {
 const styles = StyleSheet.create({
     container: { flex: 1, backgroundColor: Colors.background },
     header: {
-        paddingHorizontal: 10, 
+        paddingHorizontal: 10,
         paddingVertical: 12,
         alignSelf: 'flex-start',
     },
-    backButton: { 
-        flexDirection: 'row', 
-        alignItems: 'center' 
+    backButton: {
+        flexDirection: 'row',
+        alignItems: 'center'
     },
-    backButtonText: { 
-        color: Colors.primary, 
-        fontSize: 22, 
-        fontFamily: 'Inter_500Medium', 
-        marginLeft: -5 
+    backButtonText: {
+        color: Colors.primary,
+        fontSize: 22,
+        fontFamily: 'Inter_500Medium',
+        marginLeft: -5
     },
-    title: { 
-        fontFamily: 'Inter_700Bold', 
-        fontSize: 32, 
-        color: Colors.primary, 
+    title: {
+        fontFamily: 'Inter_700Bold',
+        fontSize: 32,
+        color: Colors.primary,
         textAlign: 'center',
         marginBottom: 16,
     },
@@ -134,8 +134,8 @@ const styles = StyleSheet.create({
         fontSize: 24,
     },
     listTitle: {
-        fontFamily: 'Inter_600SemiBold', 
-        fontSize: 22, 
+        fontFamily: 'Inter_600SemiBold',
+        fontSize: 22,
         color: Colors.primary,
         marginBottom: 12,
     },
@@ -150,20 +150,20 @@ const styles = StyleSheet.create({
     cardDetails: { flex: 1, marginLeft: 20 },
     cardBank: { fontFamily: 'Inter_600SemiBold', fontSize: 22, color: Colors.text_on_dark },
     cardNumber: { fontFamily: 'Inter_400Regular', fontSize: 18, color: Colors.text_on_dark, opacity: 0.8, marginTop: 4 },
-    addButton: { 
-        flexDirection: 'row', 
-        alignItems: 'center', 
-        backgroundColor: Colors.highlight, 
-        borderRadius: 16, 
-        padding: 18, 
-        justifyContent: 'center', 
-        marginTop: 10 
+    addButton: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: Colors.highlight,
+        borderRadius: 16,
+        padding: 18,
+        justifyContent: 'center',
+        marginTop: 10
     },
-    addButtonText: { 
-        fontFamily: 'Inter_600SemiBold', 
-        fontSize: 22, 
-        color: Colors.text_primary, 
-        marginLeft: 12 
+    addButtonText: {
+        fontFamily: 'Inter_600SemiBold',
+        fontSize: 22,
+        color: Colors.text_primary,
+        marginLeft: 12
     },
     emptyContainer: {
         alignItems: 'center',
@@ -179,11 +179,11 @@ const styles = StyleSheet.create({
         color: Colors.text_secondary,
         textAlign: 'center'
     },
-    shadow: { 
-        shadowColor: "#000", 
-        shadowOffset: { width: 0, height: 2, }, 
-        shadowOpacity: 0.23, 
-        shadowRadius: 2.62, 
-        elevation: 4, 
+    shadow: {
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 2, },
+        shadowOpacity: 0.23,
+        shadowRadius: 2.62,
+        elevation: 4,
     },
 });

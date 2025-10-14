@@ -29,7 +29,7 @@ export default function useAudioFeedback() {
     try {
       await soundObject.current.replayAsync();
     } catch (error) {
-       console.log("Failed to play sound", error);
+      console.log("Failed to play sound", error);
     }
   };
 

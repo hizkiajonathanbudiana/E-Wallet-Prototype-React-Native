@@ -1,5 +1,3 @@
-
-
 // FILE: app/tutorial.js
 import React from 'react';
 import { View, Text, StyleSheet, SafeAreaView, TouchableOpacity, Image } from 'react-native';

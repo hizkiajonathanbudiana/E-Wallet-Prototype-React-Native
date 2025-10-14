@@ -27,11 +27,11 @@ export default function ContactList({ contacts, onContactPress, showActions = fa
     const nameMatch = contactToEdit?.name.match(/(.*) \((.*)\)/);
     const baseName = nameMatch ? nameMatch[1] : contactToEdit?.name;
     const currentNickname = nameMatch ? nameMatch[2] : '';
-    
+
     const Avatar = ({ source, initials, style, textStyle }) => (
         <View style={style}>
             {source ? (
-                <Image source={source} style={{width: '100%', height: '100%'}} contentFit="cover" />
+                <Image source={source} style={{ width: '100%', height: '100%' }} contentFit="cover" />
             ) : (
                 <Text style={textStyle}>{initials}</Text>
             )}
@@ -40,17 +40,17 @@ export default function ContactList({ contacts, onContactPress, showActions = fa
 
     const ContactItem = ({ item }) => {
         const selectable = isSelectable(item);
-        return(
+        return (
             <View style={styles.contactItemContainer}>
-                <TouchableOpacity 
-                    style={styles.contactItem} 
-                    onPress={() => onContactPress(item)} 
+                <TouchableOpacity
+                    style={styles.contactItem}
+                    onPress={() => onContactPress(item)}
                     disabled={!selectable && !showActions}
                 >
-                    <Avatar 
-                        source={item.profilePicture} 
+                    <Avatar
+                        source={item.profilePicture}
                         initials={item.initials}
-                        style={[styles.avatarPlaceholder, !selectable && styles.disabled, { backgroundColor: item.color }]} 
+                        style={[styles.avatarPlaceholder, !selectable && styles.disabled, { backgroundColor: item.color }]}
                         textStyle={[styles.avatarPlaceholderText, { color: item.textColor }]}
                     />
                     <View style={styles.contactDetails}>
@@ -95,8 +95,8 @@ export default function ContactList({ contacts, onContactPress, showActions = fa
 }
 
 const styles = StyleSheet.create({
-    card: { 
-        backgroundColor: Colors.primary, 
+    card: {
+        backgroundColor: Colors.primary,
         borderRadius: 16,
         ...Platform.select({
             ios: {
@@ -110,75 +110,75 @@ const styles = StyleSheet.create({
             },
         }),
     },
-    contactItemContainer: { 
-        paddingHorizontal: 16, 
+    contactItemContainer: {
+        paddingHorizontal: 16,
         paddingTop: 16,
         paddingBottom: 16, // <-- BUG FIX DI SINI: Menambahkan padding bawah
     },
-    contactItem: { 
-        flexDirection: 'row', 
-        alignItems: 'center' 
+    contactItem: {
+        flexDirection: 'row',
+        alignItems: 'center'
     },
-    avatarPlaceholder: { 
-        width: 56, 
-        height: 56, 
-        borderRadius: 28, 
-        marginRight: 16, 
-        justifyContent: 'center', 
-        alignItems: 'center', 
-        overflow: 'hidden' 
+    avatarPlaceholder: {
+        width: 56,
+        height: 56,
+        borderRadius: 28,
+        marginRight: 16,
+        justifyContent: 'center',
+        alignItems: 'center',
+        overflow: 'hidden'
     },
-    avatarPlaceholderText: { 
-        fontFamily: 'Inter_700Bold', 
-        fontSize: 22 
+    avatarPlaceholderText: {
+        fontFamily: 'Inter_700Bold',
+        fontSize: 22
     },
-    contactDetails: { 
-        flex: 1, 
-        justifyContent: 'center' 
+    contactDetails: {
+        flex: 1,
+        justifyContent: 'center'
     },
-    contactName: { 
-        fontFamily: 'Inter_600SemiBold', 
-        fontSize: 20, 
-        color: Colors.text_on_dark, 
-        flexWrap: 'wrap', 
-        marginBottom: 4 
+    contactName: {
+        fontFamily: 'Inter_600SemiBold',
+        fontSize: 20,
+        color: Colors.text_on_dark,
+        flexWrap: 'wrap',
+        marginBottom: 4
     },
-    contactHandle: { 
-        fontFamily: 'Inter_400Regular', 
-        fontSize: 18, 
-        color: Colors.text_on_dark, 
-        opacity: 0.7 
+    contactHandle: {
+        fontFamily: 'Inter_400Regular',
+        fontSize: 18,
+        color: Colors.text_on_dark,
+        opacity: 0.7
     },
-    actionButtons: { 
-        flexDirection: 'row', 
-        justifyContent: 'flex-end', 
-        alignItems: 'center', 
-        borderTopWidth: 1, 
-        borderTopColor: Colors.secondary, 
-        marginTop: 12, 
-        paddingTop: 8, 
-        marginHorizontal: -16, 
-        paddingHorizontal: 4 
+    actionButtons: {
+        flexDirection: 'row',
+        justifyContent: 'flex-end',
+        alignItems: 'center',
+        borderTopWidth: 1,
+        borderTopColor: Colors.secondary,
+        marginTop: 12,
+        paddingTop: 8,
+        marginHorizontal: -16,
+        paddingHorizontal: 4
     },
-    actionButton: { 
-        padding: 12 
+    actionButton: {
+        padding: 12
     },
-    divider: { 
-        height: 2, 
-        backgroundColor: Colors.highlight, 
+    divider: {
+        height: 2,
+        backgroundColor: Colors.highlight,
         // marginTop: 16 <--- INI DIHAPUS, karena padding sudah ditangani di container
     },
-    emptyText: { 
-        padding: 20, 
-        textAlign: 'center', 
-        fontFamily: 'Inter_500Medium', 
-        color: Colors.text_on_dark, 
-        opacity: 0.7 
+    emptyText: {
+        padding: 20,
+        textAlign: 'center',
+        fontFamily: 'Inter_500Medium',
+        color: Colors.text_on_dark,
+        opacity: 0.7
     },
-    disabled: { 
-        opacity: 0.5 
+    disabled: {
+        opacity: 0.5
     },
-    disabledText: { 
+    disabledText: {
         color: 'rgba(255,255,255,0.5)'
     },
 });

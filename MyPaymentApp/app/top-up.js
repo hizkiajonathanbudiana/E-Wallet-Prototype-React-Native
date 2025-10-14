@@ -46,7 +46,7 @@ export default function TopUpScreen() {
             setAmount(amount + digit);
         }
     };
-    
+
     const handleBackspace = () => {
         playClickSound();
         const newAmount = amount.slice(0, -1);
@@ -61,7 +61,7 @@ export default function TopUpScreen() {
             Alert.alert("Invalid Amount", "Please enter an amount greater than zero.");
             return;
         }
-        router.push({ pathname: '/select-card', params: { amount }});
+        router.push({ pathname: '/select-card', params: { amount } });
     };
 
     return (
@@ -72,7 +72,7 @@ export default function TopUpScreen() {
                     <Text style={styles.backButtonText}>Back</Text>
                 </TouchableOpacity>
             </View>
-            
+
             <ScrollView contentContainerStyle={styles.contentContainer} keyboardShouldPersistTaps="handled">
                 <Text style={styles.title}>Top Up from Card</Text>
                 <View style={[styles.amountContainer, styles.shadow]}>
@@ -87,8 +87,8 @@ export default function TopUpScreen() {
             </ScrollView>
 
             <View style={styles.footer}>
-                <TouchableOpacity 
-                    style={[styles.proceedButton, numericAmount <= 0 && styles.disabledButton, styles.shadow]} 
+                <TouchableOpacity
+                    style={[styles.proceedButton, numericAmount <= 0 && styles.disabledButton, styles.shadow]}
                     onPress={handleProceed}
                     disabled={numericAmount <= 0}
                 >
@@ -96,13 +96,13 @@ export default function TopUpScreen() {
                 </TouchableOpacity>
 
                 <View style={styles.keypadContainer}>
-                    {[ '1', '2', '3', '4', '5', '6', '7', '8', '9' ].map((key) => (
+                    {['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((key) => (
                         <TouchableOpacity key={key} style={styles.keypadButtonWrapper} onPress={() => handleKeyPress(key)}>
                             <View style={styles.keypadButton}><Text style={styles.keypadButtonText}>{key}</Text></View>
                         </TouchableOpacity>
                     ))}
                     <TouchableOpacity style={styles.keypadButtonWrapper} onPress={() => handleKeyPress('.')}>
-                           <Text style={[styles.keypadButtonText, {color: Colors.primary}]}>.</Text>
+                        <Text style={[styles.keypadButtonText, { color: Colors.primary }]}>.</Text>
                     </TouchableOpacity>
                     <TouchableOpacity style={styles.keypadButtonWrapper} onPress={() => handleKeyPress('0')}>
                         <View style={styles.keypadButton}><Text style={styles.keypadButtonText}>0</Text></View>
@@ -128,7 +128,7 @@ const styles = StyleSheet.create({
     amountInputRow: { flexDirection: 'row', alignItems: 'center', paddingBottom: 8, width: '100%', justifyContent: 'center' },
     amountText: { fontFamily: 'Inter_700Bold', fontSize: 64, color: Colors.text_on_dark, flexShrink: 1 },
     cursor: { fontFamily: 'Inter_700Bold', fontSize: 60, color: Colors.text_on_dark, marginLeft: 2, marginRight: 4 },
-    currencyText: { fontFamily: 'Inter_500Medium', fontSize: 28, color: Colors.text_on_dark, opacity: 0.8, marginLeft: 8, alignSelf: 'flex-end', paddingBottom: 10},
+    currencyText: { fontFamily: 'Inter_500Medium', fontSize: 28, color: Colors.text_on_dark, opacity: 0.8, marginLeft: 8, alignSelf: 'flex-end', paddingBottom: 10 },
     balanceText: { fontFamily: 'Inter_500Medium', fontSize: 20, color: Colors.text_on_dark, opacity: 0.9, marginTop: 8 },
     footer: { backgroundColor: Colors.background, paddingHorizontal: 20, paddingTop: 10 },
     proceedButton: { backgroundColor: Colors.highlight, padding: 18, borderRadius: 16, alignItems: 'center', marginBottom: 16 },
@@ -139,11 +139,11 @@ const styles = StyleSheet.create({
     keypadButtonWrapper: { width: '33.33%', height: 90, justifyContent: 'center', alignItems: 'center' },
     keypadButton: { width: 80, height: 80, borderRadius: 40, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.primary },
     keypadButtonText: { fontFamily: 'Inter_400Regular', fontSize: 36, color: Colors.text_on_dark },
-    shadow: { 
-        shadowColor: "#000", 
-        shadowOffset: { width: 0, height: 2 }, 
-        shadowOpacity: 0.23, 
-        shadowRadius: 2.62, 
-        elevation: 4, 
+    shadow: {
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.23,
+        shadowRadius: 2.62,
+        elevation: 4,
     },
 });
