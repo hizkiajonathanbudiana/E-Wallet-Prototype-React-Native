@@ -1,0 +1,66 @@
+{
+  "contacts": [
+    {
+      "id": "user_jy",
+      "name": "JY",
+      "initials": "JY",
+      "color": "#BFDBFE",
+      "textColor": "#2563EB",
+      "isVerified": true
+    },
+    {
+      "id": "user_jz",
+      "name": "JZ",
+      "initials": "JZ",
+      "color": "#DDD6FE",
+      "textColor": "#7C3AED",
+      "isVerified": false
+    },
+    {
+      "id": "store_711",
+      "name": "7-Eleven",
+      "initials": "7E",
+      "color": "#FECACA",
+      "textColor": "#DC2626",
+      "isVerified": true
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_1",
+      "type": "received",
+      "contactId": "user_jy",
+      "amount": 800,
+      "date": "2025-04-02T10:30:00Z",
+      "note": "Thank you for the coffee",
+      "category": "Income"
+    },
+    {
+      "id": "txn_2",
+      "type": "sent",
+      "contactId": "user_jz",
+      "amount": 550,
+      "date": "2025-04-02T08:15:00Z",
+      "note": "Dinner",
+      "category": "Food & Drink"
+    },
+    {
+      "id": "txn_3",
+      "type": "sent",
+      "contactId": "store_711",
+      "amount": 120,
+      "date": "2025-04-01T14:05:00Z",
+      "note": "Snacks",
+      "category": "Food & Drink"
+    },
+    {
+      "id": "txn_4",
+      "type": "sent",
+      "contactId": "user_jy",
+      "amount": 1200,
+      "date": "2025-03-28T18:00:00Z",
+      "note": "New shoes",
+      "category": "Shopping"
+    }
+  ]
+}

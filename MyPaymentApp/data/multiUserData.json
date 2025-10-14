@@ -1,0 +1,62 @@
+{
+ "mrs_chen_123": {
+  "id": "mrs_chen_123",
+  "name": "Mrs. Chen",
+  "phone": "+886 912 345 678",
+  "balance": 2500,
+  "dailyLimit": 3000,
+  "guardian": { "id": null, "status": "none" },
+  "guardianRequests": [],
+  "alerts": [],
+  "cards": [
+   { "id": "card_chen_1", "bank": "E. Sun Bank", "number": "**** 8888" }
+  ],
+  "contacts": [
+   {
+   	"id": "david_456",
+   	"name": "David Chen",
+   	"initials": "DC",
+   	"color": "#BFDBFE",
+   	"textColor": "#2563EB",
+   	"isVerified": true,
+   	"profilePicture": "https://i.pravatar.cc/150?u=david_456",
+   	"isPinned": false
+  	}
+  ],
+  "transactions": [
+   { "id": "txn_chen_1", "type": "sent", "contactId": "store_711", "amount": 150, "date": "2025-10-08T14:05:00Z", "note": "Snacks", "category": "Food & Drink", "read": true }
+  ],
+  "profilePicture": "https://i.pravatar.cc/150?u=mrs_chen_123",
+  "hasSeenTutorial": false,
+  "pendingNotifications": []
+ },
+ "david_456": {
+  "id": "david_456",
+  "name": "David Chen",
+  "phone": "+886 987 654 321",
+  "balance": 8500,
+  "dailyLimit": 10000,
+  "guardian": { "id": null, "status": "none" },
+  "guardianRequests": [],
+  "alerts": [],
+  "cards": [
+   { "id": "card_david_1", "bank": "CTBC Bank", "number": "**** 1111" }
+  ],
+  "contacts": [
+   {
+   	"id": "mrs_chen_123",
+   	"name": "Mrs. Chen (Mom)",
+   	"initials": "MC",
+   	"color": "#DDD6FE",
+   	"textColor": "#7C3AED",
+   	"isVerified": true,
+   	"profilePicture": "https://i.pravatar.cc/150?u=mrs_chen_123",
+   	"isPinned": false
+  	}
+  ],
+  "transactions": [],
+  "profilePicture": "https://i.pravatar.cc/150?u=david_456",
+  "hasSeenTutorial": false,
+  "pendingNotifications": []
+ }
+}

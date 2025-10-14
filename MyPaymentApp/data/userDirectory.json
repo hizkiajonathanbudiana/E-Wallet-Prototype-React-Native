@@ -1,0 +1,102 @@
+[
+{
+	"id": "store_711",
+	"name": "7-Eleven",
+	"initials": "7E",
+	"color": "#FECACA",
+	"textColor": "#DC2626",
+	"isVerified": true,
+	"type": "merchant",
+	"profilePicture": "https://i.pravatar.cc/150?u=store_711"
+},
+{
+	"id": "store_fried_chicken",
+	"name": "Uncle Lin's Fried Chicken",
+	"initials": "FC",
+	"color": "#FEF3C7",
+	"textColor": "#92400E",
+	"isVerified": true,
+	"type": "merchant",
+	"profilePicture": "https://i.pravatar.cc/150?u=store_fried_chicken"
+},
+{
+	"id": "store_chaofan",
+	"name": "Auntie Wang's Chaofan",
+	"initials": "CF",
+	"color": "#E0E7FF",
+	"textColor": "#3730A3",
+	"isVerified": true,
+	"type": "merchant",
+	"profilePicture": "https://i.pravatar.cc/150?u=store_chaofan"
+},
+{
+	"id": "store_boba",
+	"name": "Happy Bubble Tea",
+	"initials": "BT",
+	"color": "#FBCFE8",
+	"textColor": "#9D2463",
+	"isVerified": true,
+	"type": "merchant",
+	"profilePicture": "https://i.pravatar.cc/150?u=store_boba"
+},
+{
+	"id": "store_market",
+	"name": "Da'an Morning Market",
+	"initials": "M",
+	"color": "#D1FAE5",
+	"textColor": "#065F46",
+	"isVerified": true,
+	"type": "merchant",
+	"profilePicture": "https://i.pravatar.cc/150?u=store_market"
+},
+{
+	"id": "user_s_jones",
+	"name": "Samuel Jones",
+	"initials": "SJ",
+	"color": "#FBCFE8",
+	"textColor": "#9D2463",
+	"isVerified": true,
+	"type": "user",
+	"profilePicture": "https://i.pravatar.cc/150?u=user_s_jones"
+},
+{
+	"id": "user_e_vance",
+	"name": "Eleanor Vance",
+	"initials": "EV",
+	"color": "#A5F3FC",
+	"textColor": "#0E7490",
+	"isVerified": false,
+	"type": "user",
+	"profilePicture": "https://i.pravatar.cc/150?u=user_e_vance"
+},
+{
+	"id": "user_m_garcia",
+	"name": "Maria Garcia",
+	"initials": "MG",
+	"color": "#D1FAE5",
+	"textColor": "#065F46",
+	"isVerified": true,
+	"type": "user",
+	"profilePicture": "https://i.pravatar.cc/150?u=user_m_garcia"
+},
+{
+	"id": "user_g_miller",
+	"name": "George Miller",
+	"initials": "GM",
+	"color": "#FEF3C7",
+	"textColor": "#92400E",
+	"isVerified": true,
+	"type": "user",
+	"profilePicture": "https://i.pravatar.cc/150?u=user_g_miller"
+},
+{
+	"id": "user_h_smith",
+	"name": "Helen Smith",
+	"initials": "HS",
+	"color": "#E0E7FF",
+	"textColor": "#3730A3",
+	"isVerified": false,
+	"type": "user",
+	"profilePicture": "https://i.pravatar.cc/150?u=user_h_smith"
+}
+]
